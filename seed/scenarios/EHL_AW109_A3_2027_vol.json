@@ -1,0 +1,194 @@
+{
+  "annexe": "D.5.2.14",
+  "titre": "Scénario EHL AW109 Trekker — vol réel — A3 / 2027",
+  "edition": "1.0",
+  "helico": "AW109 Trekker",
+  "annee": "A3",
+  "cycle": 2027,
+  "support": "Vol réel",
+  "variante": "VFR",
+  "evenements": [
+    {
+      "temps": "Sol",
+      "nuit": false,
+      "phase": "Dossier de vol et performances",
+      "position": "Base",
+      "actions": "Gyronimo, météo, NOTAM, carburant, masse et centrage, courbes N-1 et limites WAT ; choix des aires (terrain court, aire réduite, CP2)",
+      "items": [
+        "1.2",
+        "9.1"
+      ],
+      "conseils": "Faire relier performances et emport SMUH ; noter les circuits interrogés."
+    },
+    {
+      "temps": "Sol",
+      "nuit": false,
+      "phase": "Briefing instructeur et TEM",
+      "position": "Base",
+      "actions": "Limites, annonces « simulation » / « fin d’exercice », reprise des commandes, hauteurs minimales, critères d’interruption ; menaces du jour (météo, obstacles, nuit, fatigue) et parades",
+      "items": [
+        "1.5",
+        "9.10"
+      ],
+      "conseils": "Annoncer le mode de chaque item : vol, simulé, sol."
+    },
+    {
+      "temps": "Sol",
+      "nuit": false,
+      "phase": "Prévol",
+      "position": "Hélicoptère",
+      "actions": "Équipements de sécurité-sauvetage, visite extérieure, poste ; check-list et QRH SAF à bord",
+      "items": [
+        "1.1",
+        "1.3",
+        "1.4",
+        "1.9"
+      ],
+      "conseils": "Check-lists lues, pas de mémoire."
+    },
+    {
+      "temps": "Sol",
+      "nuit": false,
+      "phase": "Cas au sol : panne moteur et rallumage en vol",
+      "position": "Base",
+      "actions": "Conditions autorisant le rallumage, procédure QRH, limitations, décision",
+      "items": [
+        "4.13"
+      ],
+      "conseils": "Mode sol imposé : pas d’arrêt moteur en vol. L’inscrire au formulaire."
+    },
+    {
+      "temps": "0–8’",
+      "nuit": false,
+      "phase": "Mise en route, translation, départ",
+      "position": "Base",
+      "actions": "Démarrage, radio/nav, translation suivant consignes, vérifications avant décollage, décollage adapté",
+      "items": [
+        "1.6",
+        "1.7",
+        "1.8",
+        "2.1"
+      ],
+      "conseils": ""
+    },
+    {
+      "temps": "8–15’",
+      "nuit": false,
+      "phase": "Montée et maniabilité ; panne du pilote automatique",
+      "position": "Zone de travail",
+      "actions": "Virages en montée et descente à caps spécifiés ; déconnexion PA annoncée, reprise en manuel",
+      "items": [
+        "2.5",
+        "3.4",
+        "9.2",
+        "9.4"
+      ],
+      "conseils": "Une panne à la fois."
+    },
+    {
+      "temps": "15–22’",
+      "nuit": false,
+      "phase": "Transit stabilisé : alarme puis panne carburant",
+      "position": "Zone de travail",
+      "actions": "Identification, QRH, hiérarchisation, décision de déroutement",
+      "items": [
+        "3.7",
+        "3.8",
+        "9.3"
+      ],
+      "conseils": "Simulation par annonce ; pas d’action réelle sur les pompes."
+    },
+    {
+      "temps": "22–30’",
+      "nuit": false,
+      "phase": "Autorotation avec reprise moteur ; autorotation vers aire réduite",
+      "position": "Zone de travail",
+      "actions": "Gestion d’énergie, choix de l’aire, reprise anticipée à hauteur de sécurité",
+      "items": [
+        "2.6",
+        "4.10"
+      ],
+      "conseils": "Pas de posé en autorotation."
+    },
+    {
+      "temps": "30–42’",
+      "nuit": false,
+      "phase": "Terrain court : pannes avant / après PDD, avant / après PDA ; panne juste après PDD ; remise de gaz",
+      "position": "Terrain court reconnu",
+      "actions": "Interruption ou poursuite OEI selon le point de décision ; remise de gaz",
+      "items": [
+        "7.6",
+        "7.7",
+        "7.8",
+        "7.9",
+        "2.4",
+        "2.9",
+        "4.4"
+      ],
+      "conseils": "Méthode de simulation approuvée SAF ; séparer les exercices et reconfigurer."
+    },
+    {
+      "temps": "42–48’",
+      "nuit": false,
+      "phase": "CP2 ; atterrissage en dévers et vent de travers",
+      "position": "Site adapté",
+      "actions": "Trajectoire minimisant le temps d’exposition ; choix de site, approche, posé",
+      "items": [
+        "6.1",
+        "2.7",
+        "9.8"
+      ],
+      "conseils": "Ne pas forcer un site inadapté."
+    },
+    {
+      "temps": "48–52’",
+      "nuit": false,
+      "phase": "Fumées en cabine (simulées)",
+      "position": "Transit",
+      "actions": "Actions QRH, ventilation, décision de posé, évacuation commentée",
+      "items": [
+        "4.3",
+        "9.5"
+      ],
+      "conseils": ""
+    },
+    {
+      "temps": "52–60’",
+      "nuit": true,
+      "phase": "Virages aux instruments ; sortie de position inhabituelle",
+      "position": "Zone dégagée, VMC",
+      "actions": "Virages 180–360°, 30° max ; récupération annoncée par l’instructeur",
+      "items": [
+        "5.2",
+        "5.4"
+      ],
+      "conseils": "IMC simulée en VMC, surveillance extérieure par l’instructeur."
+    },
+    {
+      "temps": "60–75’",
+      "nuit": true,
+      "phase": "Navigation de nuit, approches et atterrissages",
+      "position": "Terrains de nuit",
+      "actions": "Profils variés, gestion des références visuelles nocturnes",
+      "items": [
+        "2.8",
+        "9.6",
+        "9.7"
+      ],
+      "conseils": ""
+    },
+    {
+      "temps": "75–80’",
+      "nuit": true,
+      "phase": "Retour, atterrissage, coupure, débriefing",
+      "position": "Base",
+      "actions": "Check-lists après atterrissage et coupure ; débriefing",
+      "items": [
+        "1.8",
+        "9.9"
+      ],
+      "conseils": "Tracer + / −, mode de réalisation et items non réalisés."
+    }
+  ],
+  "questions": []
+}

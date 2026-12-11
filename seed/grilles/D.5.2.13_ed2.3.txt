@@ -1,0 +1,185 @@
+# Grille importée depuis la maquette e-CHL / e-EHL
+@annexe D.5.2.13
+@titre Contrôle Hors Ligne H145 D3
+@nature CHL
+@helico H145 D3
+@edition 2.3
+@date 
+@colonnes 1s=A1:Sim | 1h=A1:Hel | 2s=A2:Sim | 2h=A2:Hel | 3s=A3:Sim | 3h=A3:Hel | N=NVIS
+@decisions T1 + | T1 - | T2 + | T2 -
+@modifications Remplace : Édition 2.2 du 17/06/2026
+§ 1. Briefing
+1.1 | Contrôle de la documentation machine | 1h=M 2h=M 3h=M N=M |  | 
+1.2 | Contrôle de la documentation pilote | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M N=M |  | 
+1.3 | Contrôle des connaissances théoriques | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M N=M |  | 
+1.4 | Briefing des exercices | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M N=M |  | 
+1.5 | Briefing de sécurité | 1h=M 2h=M 3h=M N=M |  | 
+§ 2. Préparation et vérifications prévol
+2.1 | Contrôle des équipements de sécurité-sauvetage (Hel : à bord ; Sim : au briefing avant vol) | 1h=M 2h=M 3h=M 1s=M 2s=M 3s=M N=M |  | 
+2.2 | Calcul de la masse au décollage et du centrage | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M N=M |  | 
+2.3 | Inspection visuelle externe de l’hélicoptère (Hel uniquement) | 1h=M 2h=M 3h=M 1s=NA 2s=NA 3s=NA N=M |  | 
+2.4 | Inspection du poste de pilotage | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M N=M |  | 
+2.5 | Briefing avec le TCM | 1s=M 2s=M 3s=M N=M |  | 
+2.6 | Briefing TEM avant décollage (menaces, erreurs, parades) | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M N=M |  | 
+2.7 | Procédures de démarrage, vérification des équipements radio/nav, sélection et paramétrage des fréquences de navigation et de communication | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M N=M |  | 
+2.8 | Translation suivant les consignes du contrôle aérien (ou instructeur) | 1h=M 2h=M 3h=M N=M |  | 
+2.9 | Procédures et vérifications avant décollage / procédures post-atterrissage et coupure | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M N=M |  | 
+2.10 | Lecture des check-lists normales en équipage (TCM à voix haute, pilote en réponse) — check-list SAF « H145 version FSTD » sur simulateur | 1s=M 2s=M 3s=M N=M |  | 
+§ 3. Procédures et manœuvres en vol
+3.1 | Décollage (différents profils) | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M N=M |  | 
+3.2 | Virages en montée et en descente à des caps spécifiés | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M N=M |  | 
+3.3 | Virages aux instruments de 180° à 360° (30° d’inclinaison max.) | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M N=M |  | 
+3.4 | Descente en autorotation (reprise moteur) | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M N=M |  | 
+3.5 | Atterrissages en dévers (choix de site) et vent de travers | 1h=M 2s=M 3h=M N=M |  | 
+3.6 | Atterrissages (différents profils) | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M N=M |  | 
+3.7 | Interaction avec le TCM | 1s=M 2s=M 3s=M |  | 
+3.8 | Consignes TCM (gestion des pax) | 1s=M 2s=M 3s=M |  | 
+§ 4. Exploitation normale et inhabituelle des systèmes | items M de l’année (une panne évolutive = une panne) ; type de message à la discrétion de l’examinateur pour les cases vides
+§§ 4.1 Régulation
+4.1.1 | FADEC DEGRADED | 1h=M 2h=M 3h=M |  | 
+4.1.2 | FADEC FAIL | 1s=M 2s=M 3s=M N=M |  | 
+4.1.3 | FADEC N2 DISAGREE | 1s=M |  | 
+§§ 4.2 Système carburant
+4.2.1 | LOW FUEL 1 and/or 2 | 1s=M |  | 
+4.2.2 | AFT or FWD FUEL PMP | 1h=M |  | 
+4.2.3 | AFT and FWD FUEL PMP | 2h=M |  | 
+4.2.4 | FUEL QTY DEG | 2s=M |  | 
+4.2.5 | FUEL QTY FAIL | 2s=M |  | 
+4.2.6 | FUEL RESERVE | 1s=M |  | 
+4.2.7 | FUEL PRESS | 3s=M N=M |  | 
+4.2.8 | JET FUEL PMP | 3s=M |  | 
+§§ 4.3 Système électrique
+4.3.1 | BAT OVHT | 1s=M 2s=M 3s=M N=M |  | 
+4.3.2 | BAT DISCHARGING | 1h=M |  | 
+4.3.3 | ELEC OVERLIMIT | 2s=M |  | 
+4.3.4 | GEN1 or/and GEN2 DISCONNECTED | 2h=M |  | 
+4.3.5 | GEN OVERHEAT | 3s=M |  | 
+4.3.6 | STBY BAT DISCH or FAIL | 1s=M |  | 
+4.3.7 | REAR PANEL C/B | 2s=M |  | 
+§§ 4.4 Hydraulique | en A3 Sim : une seule panne évolutive (LOW PRESS → OVERLIMIT → TR SHUT OFF → TREND)
+4.4.1 | HYD LOW PRESS | 3s=M |  | 
+4.4.2 | HYD OVERLIMIT | 3s=M |  | 
+4.4.3 | HYD1 TR SHUT OFF | 3s=M |  | 
+4.4.4 | HYD TREND | 3s=M |  | 
+§§ 4.5 Pilote automatique
+4.5.1 | AUTOPILOT / AP | 1s=M 2s=M 3s=M N=M |  | 
+4.5.2 | AP ACTUATOR | 1h=M |  | 
+4.5.3 | AP CONTROL | 2s=M |  | 
+4.5.4 | AP REDUNDANCY | 2h=M |  | 
+4.5.5 | AP TRIM OFF | 1s=M |  | 
+4.5.6 | BACKUP SAS | 3h=M N=M |  | 
+4.5.7 | UPPER MODE OVERRIDE | 1h=M 2h=M 3h=M |  | 
+§§ 4.6 Avionics
+4.6.1 | AMC FAIL or AMC CHAN X FAIL | 1s=M |  | 
+4.6.2 | ATT FAIL | 1s=M |  | 
+4.6.3 | <-AIR-> | 1s=M |  | 
+4.6.4 | <-HDG-> | 1h=M |  | 
+4.6.5 | HDG1 or/and HDG2 FAIL | 1s=M |  | 
+4.6.6 | MM indication failure | 1s=M |  | 
+§§ 4.7 Climate control
+4.7.1 | AVIONICS OVHT | 2s=M |  | 
+4.7.2 | MFD OVERHEAT | 2h=M |  | 
+4.7.3 | PITOT HEATER FAIL | 2s=M |  | 
+4.7.4 | PITOT STAT HTR FAIL | 2s=M |  | 
+§§ 4.8 Gearbox | en A3 Sim : une seule panne évolutive (OIL P → HIGH TEMP → OVERLIMIT → TREND / CHIP SENSOR)
+4.8.1 | MGB OIL P | 1s=M 2s=M 3s=M N=M |  | 
+4.8.2 | MGB CHIP | 2s=M |  | 
+4.8.3 | MGB HIGH TEMP | 3s=M |  | 
+4.8.4 | MGB OVERLIMIT | 3s=M |  | 
+4.8.5 | TGB CHIP | 1s=M |  | 
+4.8.6 | MGB TREND | 3s=M |  | 
+4.8.7 | MGB or TGB CHIP SENSOR | 3s=M |  | 
+§§ 4.9 Radio, équipement de navigation, instruments (si applicable)
+4.9.1 | ADF |  | à la discrétion (si équipé) | 
+4.9.2 | VOR/ILS |  | à la discrétion (si équipé) | 
+4.9.3 | GPS | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M |  | 
+4.9.4 | RADAR | 1h=M 2h=M 3h=M |  | 
+4.9.5 | HTAWS | 1s=M 2s=M 3s=M |  | 
+4.9.6 | TCAS | 1h=M 2h=M 3h=M |  | 
+§ 5. Procédures inhabituelles et d’urgence | items M de l’année
+5.1 | Feu moteur | 1s=M 2s=M 3s=M 3h=M N=M |  | 
+5.2 | Exercices incendie (avec évacuation si applicable) | 2h=M 3s=M |  | 
+5.3 | Contrôle et évacuation des fumées (simulées) | 1h=M |  | 
+5.4 | Panne moteur (simulée) (en utilisant différents cas, ex. : ENG FAIL, ENG LOW PRESS, ENG CHIP…) | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M N=M |  | 
+5.5 | Blocage de la commande du rotor anticouple | 1s=M 3s=M N=M |  | 
+5.6 | Panne des systèmes d’éclairage (spécifique nuit) | 1s=M 2s=M 3s=M N=M |  | 
+5.7 | Autres procédures d’urgence du FLM | 1h=M 2h=M 3h=M |  | 
+§ 6. Procédures pannes moteurs OEI | contrôle sur au moins deux profils différents
+6.1 | Remise de gaz suite à une panne moteur avant le PDA | 1s=M 1h=M 2s=M 3s=M N=M |  | 
+6.2 | Atterrissage suite à une panne moteur après le PDA | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M N=M |  | 
+6.3 | Panne moteur en stationnaire DES | 3s=M |  | 
+6.4 | Panne moteur en croisière | 1s=M 1h=M |  | 
+6.5 | Panne moteur avant PDD – Terrain dégagé | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M |  | 
+6.6 | Panne moteur après PDD – Terrain dégagé | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M |  | 
+6.7 | Panne moteur avant PDD – RTL | 1s=M 2s=M 2h=M 3s=M 3h=M |  | 
+6.8 | Panne moteur après PDD – RTL | 1s=M 2s=M 2h=M 3s=M 3h=M |  | 
+6.9 | Panne moteur avant PDD – ERTL | 1s=M |  | 
+6.10 | Panne moteur après PDD – ERTL | 2s=M 2h=M |  | 
+6.11 | Panne moteur avant PDD – VTOL | 1s=M 2s=M 3s=M N=M |  | 
+6.12 | Panne moteur après PDD – VTOL | 1s=M 2s=M 3s=M N=M |  | 
+§ 7. Procédures IMC (pilote VFR uniquement)
+7.1 | Entrée par inadvertance en conditions IMC | 1s=M 2s=M 3s=M |  | 
+7.2 | Descente en autorotation en conditions IMC | 1s=M 2s=M 3s=M |  | 
+7.3 | Sortie de positions inhabituelles | 1s=M 2s=M 3s=M |  | 
+§ 8. Procédures exclusivement effectuées sur FSTD
+8.1 | Enfoncement avec puissance et sortie de vortex | 1s=M 1h=NA 2h=NA 3h=NA |  | 
+8.2 | Autorotation sur une aire de dimensions réduites | 2s=M 1h=NA 2h=NA 3h=NA |  | 
+8.3 | Descente en autorotation moteur coupé | 3s=M 1h=NA 2h=NA 3h=NA |  | 
+8.4 | Perte totale du rotor anticouple | 1s=M 1h=NA 2h=NA 3h=NA |  | 
+8.5 | Panne moteur et rallumage en vol | 1s=M 1h=NA 2h=NA 3h=NA |  | 
+8.6 | Alarmes, messages d’avertissement et actions correctives | 1s=M 2s=M 3s=M 1h=NA 2h=NA 3h=NA |  | 
+8.7 | Décollage masse maximale | 2s=M 1h=NA 2h=NA 3h=NA |  | 
+§ 9. Exploitation en CP2 sans assurance d’atterrissage forcé en sécurité en cas de panne moteur (CAT.POL.H.305)
+9.1 | Sélection de trajectoires pour minimiser le temps d’exposition | 2s=M N=M |  | 
+9.2 | Décollages / atterrissages avec profils variés | 3s=M N=M |  | 
+9.3 | Évaluation du temps d’exposition | 1s=M N=M |  | 
+§ 10. Procédures aux instruments (PNT qualifié IFR) | tous les items sont réalisés en conditions IMC réelles ou simulées
+10.1 | Transition VFR vers IFR | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M |  | 
+10.2 | Simulation de panne moteur durant le départ | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M |  | 
+10.3 | Procédures d’attente | 2s=M 3h=M |  | 
+10.4 | Respect des trajectoires (départ et arrivée) et des instructions du contrôle aérien | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M |  | 
+10.5 | Approche 2D* | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M |  | 
+10.6 | Approche 3D* | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M |  | 
+10.7 | Simulation de panne moteur durant l’approche (avec modes supérieurs) |  | à la discrétion de l’examinateur | 
+10.8 | Simulation de panne moteur durant l’approche (sans modes supérieurs) | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M |  | 
+10.9 | API |  | à la discrétion de l’examinateur | 
+10.10 | API N-1 | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M |  | 
+10.11 | Autorotation | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M |  | 
+10.12 | Transition IFR vers VFR | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M |  | 
+10.13 | Transition IFR vers VFR N-1 | 3s=M |  | 
+10.14 | Sortie de position inhabituelle | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M |  | 
+§§ *A minima une approche sera une approche RNP ; les approches sont effectuées jusqu’aux minimas.
+§ 11. Procédures liées à l’agrément SPA.NVIS | complément NVIS : les items M sont à effectuer a minima lors du CHL de complément NVIS
+§§ Procédures normales, d’urgences et manœuvres en vol
+11.a | Vérification des équipements | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M |  | 
+11.b | Préréglage des JVN avant le vol | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M |  | 
+11.c | Vérifications avant mise en stationnaire | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M |  | 
+11.d | Accoutumance et appropriation de l’image JVN en croisière | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M |  | 
+11.e | Estimation et évaluation des visibilités | 1s=M 2s=M 3s=M 1h=NA 2h=NA 3h=NA |  | 
+11.f | Accoutumance aux différentes phases de vol sous JVN | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M |  | 
+11.g | Procédure de passage sous JVN Alt ≥ 500 ft/sol | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M |  | 
+11.h | Vol de croisière sous JVN en palier Alt ≥ 1200 ft/sol | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M |  | 
+11.i | Procédure de sortie de JVN Alt ≥ 500 ft/sol | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M |  | 
+11.j | Virages en montée et descente sur des caps spécifiés sous JVN | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M |  | 
+11.k | Détermination de la zone de posé | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M |  | 
+11.l | Trajectoires de sécurité | 1s=M 1h=M 2s=NA 2h=M 3s=M 3h=M |  | 
+11.m | Reconnaissance adaptée | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M |  | 
+§§ Procédures d’urgences et de sauvegarde
+11.n | Pannes des JVN | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M |  | 
+11.o | Panne de l’éclairage de bord | 2s=M 3s=M |  | 
+11.p | Panne radio, équipement de navigation, instruments |  | à la discrétion de l’examinateur | 
+11.q | Panne du pilote automatique (si applicable) |  | à la discrétion de l’examinateur | 
+11.r | Alarmes, messages d’avertissement et actions correctives |  | à la discrétion de l’examinateur | 
+11.s | Simulation d’entrée en couche avec demi-tour | 1s=M 2s=M |  | 
+11.t | Simulation panne moteur sous JVN, descente et poser d’urgence | 2s=M 3s=M |  | 
+§ 12. Appréciation générale / CRM
+12.a | Connaissance | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M N=M |  | 
+12.b | Pilotage manuel | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M N=M |  | 
+12.c | Application des procédures | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M N=M |  | 
+12.d | Gestion des automatismes | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M N=M |  | 
+12.e | Gestion de la charge de travail | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M N=M |  | 
+12.f | Leadership et travail en équipage | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M N=M |  | 
+12.g | Communication | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M N=M |  | 
+12.h | Conscience de la situation | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M N=M |  | 
+12.i | Décision | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M N=M |  | 
+12.j | Prise en compte du TEM (menaces, erreurs, parades) | 1s=M 1h=M 2s=M 2h=M 3s=M 3h=M N=M |  | 

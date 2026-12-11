@@ -1,0 +1,23 @@
+{
+  "name": "e-chl",
+  "version": "1.0.0-lot1",
+  "private": true,
+  "description": "e-CHL / e-EHL — saisie, signature, envoi et archivage des contrôles et entraînements hors ligne PNT (annexes D.5.2)",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "AUTH_MODE=dev node server/index.js",
+    "seed": "node server/seed.js",
+    "test": "node --test test/*.test.js",
+    "backup": "node server/backup.js",
+    "restore-test": "node server/backup.js --test-restore"
+  },
+  "dependencies": {
+    "jose": "^6.3.1",
+    "nodemailer": "^10.6.6",
+    "pdfkit": "^0.21.0"
+  }
+}

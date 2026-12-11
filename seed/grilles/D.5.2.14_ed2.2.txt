@@ -1,0 +1,92 @@
+# Grille importée depuis la maquette e-CHL / e-EHL
+@annexe D.5.2.14
+@titre Entraînement Hors Ligne PNT – AW109 Trekker
+@nature EHL
+@helico AW109 Trekker
+@edition 2.2
+@date 
+@colonnes 1=A1 | 2=A2 | 3=A3
+@decisions + | -
+@modifications Remplace : Édition 2.1 (en-tête daté du 11/12/2024, fichier nommé « 06-06-25 »)
+§ 1. Préparation et vérifications prévol
+1.1 | Contrôle des équipements de sécurité-sauvetage (à bord) | 1=M 2=M 3=M |  | 
+1.2 | Calcul de la masse au décollage et du centrage | 1=M 2=M 3=M |  | 
+1.3 | Inspection visuelle externe de l’hélicoptère | 1=M 2=M 3=M |  | 
+1.4 | Inspection du poste de pilotage | 1=M 2=M 3=M |  | 
+1.5 | Briefing TEM avant décollage (menaces, erreurs, parades) | 1=M 2=M 3=M |  | 
+1.6 | Procédures de démarrage, vérification des équipements radio/nav, sélection et paramétrage des fréquences de navigation et de communication | 1=M 2=M 3=M |  | 
+1.7 | Translation suivant les consignes du contrôle aérien (ou instructeur) | 1=M 2=M 3=M |  | 
+1.8 | Procédures et vérifications avant décollage / procédures post-atterrissage et coupure | 1=M 2=M 3=M |  | 
+1.9 | Utilisation des check-lists SAF AW109 Trekker (lecture, pas de mémoire) | 1=M 2=M 3=M |  | 
+§ 2. Procédures et manœuvres en vol
+2.1 | Décollage (différents profils) | 1=M 2=M 3=M |  | 
+2.2 | Décollage masse maximale (réel ou simulé) | 2=M |  | 
+2.3 | Décollage avec panne moteur juste avant le PDD (*) | 1=M |  | 
+2.4 | Décollage avec panne moteur juste après le PDD (*) | 3=M |  | 
+2.5 | Virages en montée et en descente à des caps spécifiés | 1=M 2=M 3=M |  | 
+2.6 | Descente en autorotation (reprise moteur) | 1=M 2=M 3=M |  | 
+2.7 | Atterrissages en dévers (choix de site) et vent de travers | 1=M 2=M 3=M |  | 
+2.8 | Atterrissages (différents profils) | 1=M 2=M 3=M |  | 
+2.9 | Remise de gaz suite à une panne moteur avant le PDA (*) | 1=M 2=M 3=M |  | 
+2.10 | Atterrissage suite à une panne moteur après le PDA (*) | 2=M |  | 
+§ 3. Exploitation normale et inhabituelle des systèmes | items M de l’année (une panne évolutive = une panne)
+3.1 | Panne de régulation manuelle | 2=M |  | 
+3.2 | Panne du système électrique | 2=M |  | 
+3.3 | Panne hydraulique | 2=M |  | 
+3.4 | Panne du pilote automatique (si applicable) | 1=M 3=M |  | 
+3.5 | Panne SAS |  | à la discrétion de l’instructeur | 
+3.6 | Panne radio, équipement de navigation, instruments | 1=M |  | 
+3.7 | Alarmes, messages d’avertissement et actions correctives | 1=M 3=M |  | 
+3.8 | Panne du système carburant (pompes, panne d’affichage…) | 3=M |  | 
+§ 4. Procédures inhabituelles et d’urgence | items M de l’année
+4.1 | Feu moteur | 2=M |  | 
+4.2 | Exercices incendie (avec évacuation si applicable) | 1=M |  | 
+4.3 | Contrôle et évacuation des fumées (simulées) | 3=M |  | 
+4.4 | Panne moteur (simulée) | 1=M 2=M 3=M |  | 
+4.5 | Blocage de la commande du rotor anticouple | 1=M |  | 
+4.6 | Panne des systèmes d’éclairage (spécifique nuit) | 2=M |  | 
+4.7 | Panne du système d’alerte de proximité du sol | 1=M |  | 
+4.8 | Autres procédures d’urgence du FLM | 2=M |  | 
+§§ Procédures de type FSTD en vol réel : mode de réalisation imposé (pas de coupure moteur, de vortex provoqué ni de perte réelle de RAC)
+4.9 | Enfoncement avec puissance et sortie de vortex | 2=M | mode : au sol (discussion : conditions, signes précurseurs, récupération) | sol
+4.10 | Autorotation sur une aire de dimensions réduites (simulée) | 3=M | mode : en vol, avec reprise moteur, hauteur de sécurité | 
+4.11 | Descente en autorotation moteur coupé | 1=M | mode : au sol (briefing et questions) | sol
+4.12 | Perte totale du rotor anticouple | 2=M | mode : au sol (briefing et questions) | sol
+4.13 | Panne moteur et rallumage en vol | 3=M | mode : au sol (briefing et questions) – pas d’arrêt moteur en vol | sol
+§ 5. Procédures IMC (simulées, en VMC, instructeur assurant la surveillance extérieure)
+5.1 | Entrée par inadvertance en conditions IMC | 1=M |  | 
+5.2 | Virages aux instruments de 180° à 360° (30° d’inclinaison max.) | 1=M 2=M 3=M |  | 
+5.3 | Descente en autorotation en condition IMC simulée | 2=M | simulée en VMC uniquement, avec reprise moteur | 
+5.4 | Sortie de position inhabituelle | 3=M |  | 
+§ 6. Exploitation en CP2 sans assurance d’atterrissage forcé en sécurité en cas de panne moteur (CAT.POL.H.305)
+6.1 | Sélection de trajectoires pour minimiser le temps d’exposition | 3=M |  | 
+6.2 | Décollages / atterrissages avec profils variés | 1=M |  | 
+6.3 | Évaluation du temps d’exposition | 2=M |  | 
+§ 7. Procédures pannes moteurs
+7.1 | Panne moteur en stationnaire DES | 1=M |  | 
+7.2 | Panne moteur avant PDD – Terrain dégagé | 2=M |  | 
+7.3 | Panne moteur après PDD – Terrain dégagé | 2=M |  | 
+7.4 | Panne moteur avant PDA – Terrain dégagé | 2=M |  | 
+7.5 | Panne moteur après PDA – Terrain dégagé | 2=M |  | 
+7.6 | Panne moteur avant PDD – Terrain court | 3=M |  | 
+7.7 | Panne moteur après PDD – Terrain court | 3=M |  | 
+7.8 | Panne moteur avant PDA – Terrain court | 3=M |  | 
+7.9 | Panne moteur après PDA – Terrain court | 3=M |  | 
+7.10 | Panne moteur avant PDD – Terrain élevé |  | à la discrétion de l’instructeur (aire élevée disponible) | 
+7.11 | Panne moteur après PDD – Terrain élevé |  | à la discrétion de l’instructeur (aire élevée disponible) | 
+7.12 | Panne moteur avant PDD – Espace confiné | 1=M |  | 
+7.13 | Panne moteur après PDD – Espace confiné | 1=M |  | 
+7.14 | Panne moteur avant PDA – Espace confiné | 1=M |  | 
+7.15 | Panne moteur après PDA – Espace confiné | 1=M |  | 
+§ 8. Procédures liées à l’agrément SPA.NVIS – NON APPLICABLE à l’AW109 Trekker | rubrique retirée de la grille (pas d’agrément NVIS sur AW109 Trekker)
+§ 9. Appréciation générale / CRM
+9.1 | Connaissance | 1=M 2=M 3=M |  | 
+9.2 | Pilotage manuel | 1=M 2=M 3=M |  | 
+9.3 | Application des procédures | 1=M 2=M 3=M |  | 
+9.4 | Gestion des automatismes | 1=M 2=M 3=M |  | 
+9.5 | Gestion de la charge de travail | 1=M 2=M 3=M |  | 
+9.6 | Leadership et travail en équipage | 1=M 2=M 3=M |  | 
+9.7 | Communication | 1=M 2=M 3=M |  | 
+9.8 | Conscience de la situation | 1=M 2=M 3=M |  | 
+9.9 | Décision | 1=M 2=M 3=M |  | 
+9.10 | Prise en compte du TEM (menaces, erreurs, parades) | 1=M 2=M 3=M |  | 
